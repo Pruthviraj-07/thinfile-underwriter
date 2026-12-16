@@ -1,0 +1,144 @@
+{
+  "holdout_samples": 61505,
+  "observed_default_rate": 0.0807,
+  "age_ablation": {
+    "auc_with_age": 0.7809,
+    "auc_without_age": 0.7787,
+    "auc_delta": 0.0022,
+    "age_features_removed": true,
+    "n_active_features": 57
+  },
+  "oof_cv_roc_auc": 0.7727,
+  "single_fold_holdout_aucs": [
+    0.777,
+    0.7774,
+    0.7774,
+    0.777,
+    0.7774
+  ],
+  "selected_calibrator": "platt",
+  "calibration_slope": 0.9829,
+  "calibration_intercept": -0.0254,
+  "paired_bootstrap_brier_diff_platt_minus_iso_95ci": [
+    -2e-05,
+    7e-05
+  ],
+  "calibrator_comparison": {
+    "uncalibrated": {
+      "roc_auc": 0.7787,
+      "pr_auc": 0.2701,
+      "brier_score": 0.0665,
+      "log_loss": 0.23976,
+      "ece": 0.00312,
+      "mean_pred_pd": 0.0801
+    },
+    "platt": {
+      "roc_auc": 0.7787,
+      "pr_auc": 0.2701,
+      "brier_score": 0.06648,
+      "log_loss": 0.23978,
+      "ece": 0.00344,
+      "mean_pred_pd": 0.0805
+    },
+    "isotonic": {
+      "roc_auc": 0.7787,
+      "pr_auc": 0.2632,
+      "brier_score": 0.06645,
+      "log_loss": 0.23962,
+      "ece": 0.00223,
+      "mean_pred_pd": 0.0805
+    }
+  },
+  "holdout_metrics": {
+    "roc_auc": 0.7787,
+    "roc_auc_95ci": [
+      0.7723,
+      0.7847
+    ],
+    "pr_auc": 0.2701,
+    "pr_auc_95ci": [
+      0.2591,
+      0.281
+    ],
+    "ks_statistic": 0.4191,
+    "brier_score": 0.06648,
+    "brier_score_95ci": [
+      0.065,
+      0.0679
+    ],
+    "brier_skill_score": 0.1043,
+    "ece": 0.00344,
+    "mean_predicted_pd": 0.0805
+  },
+  "segment_benchmarks_oof_frozen": {
+    "bureau_thin_cohort": {
+      "definition": "ext_source_count <= 1",
+      "count": 7518,
+      "share_with_ge3_history_sources": 0.9385,
+      "app_only_baseline_auc": 0.7231,
+      "thinfile_underwriter_auc": 0.7434,
+      "oof_frozen_cutoff_full": 0.09777,
+      "app_only_approval_rate": 0.5964,
+      "app_only_realized_bad_rate": 0.05,
+      "full_model_approval_rate": 0.6632,
+      "full_model_realized_bad_rate": 0.0503,
+      "relative_approval_lift_vs_app_only_pct": 11.2
+    },
+    "true_ntc_cohort": {
+      "definition": "n_history_sources <= 1",
+      "count": 3014,
+      "observed_default_rate": 0.0574,
+      "roc_auc": 0.8061,
+      "ece": 0.00631
+    },
+    "thick_file_cohort": {
+      "definition": "ext_source_count >= 2",
+      "count": 53987,
+      "roc_auc": 0.7833
+    }
+  },
+  "fairness_audit": {
+    "by_gender": {
+      "F": {
+        "count": 40467,
+        "observed_default_rate": 0.0697,
+        "mean_predicted_pd": 0.0751,
+        "roc_auc": 0.776,
+        "auto_approve_rate_pd_lt_08": 0.709
+      },
+      "M": {
+        "count": 21036,
+        "observed_default_rate": 0.1021,
+        "mean_predicted_pd": 0.0908,
+        "roc_auc": 0.7746,
+        "auto_approve_rate_pd_lt_08": 0.6272
+      }
+    },
+    "by_age_band": {
+      "18-30": {
+        "count": 9164,
+        "observed_default_rate": 0.1149,
+        "mean_predicted_pd": 0.1237,
+        "roc_auc": 0.7523
+      },
+      "31-45": {
+        "count": 24693,
+        "observed_default_rate": 0.0883,
+        "mean_predicted_pd": 0.0849,
+        "roc_auc": 0.7886
+      },
+      "46-60": {
+        "count": 20601,
+        "observed_default_rate": 0.0671,
+        "mean_predicted_pd": 0.0664,
+        "roc_auc": 0.765
+      },
+      "60+": {
+        "count": 7047,
+        "observed_default_rate": 0.0495,
+        "mean_predicted_pd": 0.0498,
+        "roc_auc": 0.7479
+      }
+    }
+  }
+}

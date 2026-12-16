@@ -1,0 +1,74 @@
+{
+  "annuity_unit_verified": "per_installment_monthly",
+  "income_cap_applied": 2000000.0,
+  "fairness_proxy_audit": {
+    "explicit_age_gender_removed": true,
+    "residual_young_applicant_proxy_auc": 0.8618,
+    "residual_gender_proxy_auc": 0.7156,
+    "audit_note": "Residual proxy signal arises primarily from credit bureau history length; monitored via matched-risk approval parity."
+  },
+  "frozen_policy_cutoffs": {
+    "approve_pd_max": 0.09,
+    "foir_approve_cap": 1.05,
+    "foir_hard_cap": 1.15,
+    "review_pd_max": 0.135
+  },
+  "segment_metrics": {
+    "holdout_test": {
+      "Thick-File": {
+        "count": 51398,
+        "default_rate": 0.0797,
+        "roc_auc": 0.7818,
+        "pr_auc": 0.2705,
+        "brier": 0.0656
+      },
+      "Bureau-Thin": {
+        "count": 7093,
+        "default_rate": 0.098,
+        "roc_auc": 0.7407,
+        "pr_auc": 0.2769,
+        "brier": 0.08057
+      },
+      "True-NTC": {
+        "count": 3014,
+        "default_rate": 0.0574,
+        "roc_auc": 0.8061,
+        "pr_auc": 0.2649,
+        "brier": 0.04836
+      }
+    },
+    "untouched_demo_replay": {
+      "Thick-File": {
+        "count": 2116,
+        "default_rate": 0.0709,
+        "roc_auc": 0.7723,
+        "pr_auc": 0.2446,
+        "brier": 0.05997
+      },
+      "Bureau-Thin": {
+        "count": 266,
+        "default_rate": 0.1353,
+        "roc_auc": 0.7899,
+        "pr_auc": 0.2955,
+        "brier": 0.11043
+      },
+      "True-NTC": {
+        "count": 118,
+        "default_rate": 0.0424,
+        "roc_auc": 0.5912,
+        "pr_auc": 0.0978,
+        "brier": 0.04213
+      }
+    }
+  },
+  "untouched_demo_replay": {
+    "total_applicants": 2500,
+    "auto_approve_rate": 0.0316,
+    "auto_approve_bad_rate": 0.0253,
+    "manual_review_rate": 0.0224,
+    "manual_review_bad_rate": 0.0893,
+    "decline_rate": 0.946,
+    "decline_bad_rate": 0.0778,
+    "matched_volume_baseline_bad_rate": 0.0127
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "policy_summary": {
+    "naive_baseline": {
+      "approval_rate": 0.1924,
+      "realized_bad_rate": 0.035,
+      "portfolio_expected_profit": 706845121.76
+    },
+    "thinfile_underwriter_auto_approve": {
+      "approval_rate": 0.2278,
+      "manual_review_rate": 0.2864,
+      "decline_rate": 0.4859,
+      "realized_bad_rate_auto_approve": 0.0353,
+      "realized_bad_rate_manual_review": 0.0607,
+      "realized_bad_rate_decline": 0.1138,
+      "portfolio_expected_profit_auto_approve": 783430600.0
+    },
+    "swap_set_matrix": {
+      "both_approve_count": 10452,
+      "both_approve_bad_rate": 0.0304,
+      "swap_in_count": 3557,
+      "swap_in_bad_rate": 0.0498,
+      "swap_out_count": 1379,
+      "swap_out_bad_rate": 0.0696,
+      "both_reject_count": 46117,
+      "both_reject_bad_rate": 0.0949
+    }
+  },
+  "lgd_sensitivity": [
+    {
+      "lgd_assumption": 0.35,
+      "auto_approve_net_profit": 799758605.84,
+      "naive_policy_net_profit": 721217304.78,
+      "incremental_profit_gain": 78541301.06
+    },
+    {
+      "lgd_assumption": 0.45,
+      "auto_approve_net_profit": 783430600.0,
+      "naive_policy_net_profit": 706845121.76,
+      "incremental_profit_gain": 76585478.23
+    },
+    {
+      "lgd_assumption": 0.55,
+      "auto_approve_net_profit": 767102594.16,
+      "naive_policy_net_profit": 692472938.75,
+      "incremental_profit_gain": 74629655.41
+    },
+    {
+      "lgd_assumption": 0.6,
+      "auto_approve_net_profit": 758938591.24,
+      "naive_policy_net_profit": 685286847.24,
+      "incremental_profit_gain": 73651744.0
+    }
+  ],
+  "demo_recourse_audit": {
+    "evaluated_non_approved": 50,
+    "flipped_to_approve": 1,
+    "sample_case": {
+      "SK_ID_CURR": 217261,
+      "original_decision": "MANUAL_REVIEW",
+      "original_credit": 1223010.0,
+      "original_pd_pct": 2.11,
+      "top_adverse_reasons": [
+        "Credit Bureau Utilization & Recent Velocity"
+      ],
+      "top_reason_fold_stability": 1.0,
+      "counter_offer": {
+        "offer_amount_factor": 0.95,
+        "recommended_credit": 1161900.0,
+        "recommended_annuity": 46077.56,
+        "recommended_tenure_months": 25.2,
+        "new_calibrated_pd_pct": 2.14,
+        "new_foir_pct": 210.9,
+        "expected_profit": 156824.12
+      }
+    }
+  }
+}
